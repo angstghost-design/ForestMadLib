@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forest Lib</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- My CSS -->
+    <link rel="stylesheet" href="css/forest.css">
+
+    <!-- Latest compiled JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</head>
+<div class="container bg-success">
+    <div class="row">
+        <div class="col-sm-12 text-center rounded">
+            <header>
+                <h2>Time in the Forest</h2>
+                <h4>Word meaning</h4>
+                <ul>
+                    <li>Verb - an action</li>
+                    <li>Adverb - a word describing an action</li>
+                    <li>Adjective - a word describing a person, place, or thing</li>
+                    <li>Vehicle - a machine that transports you places</li>
+                    <li>body part - a part of your body</li>
+                    <li>Feeling - an emotion that people feel</li>
+                    <li>Facial expression - when you show your feelings using your face</li>
+                </ul>
+            </header>
+        </div>
+    </div>
+</div>
+
+<body>
+
+    <div class="container-fluid bg-success-subtle">
+        <div class="row">
+            <div class="col-sm-12 text-center ms-3 ps-3 my-3 py-3">
+                <h5>Please go through the page and put whatever first comes to mind in the text boxes below, if you need
+                    a reminder on what each box is asking for just scroll to the top for definitions.</h5>
+            </div>
+        </div>
+        <form action="javascript: write();">
+
+            <div class="row">
+                <div class="col-sm-12 my-2 ms-5 p-2">
+                    <label class="form-label" for="wea">Weather that ends in y:</label>
+                    <input class="form-control" type="text" id="wea" name="wea" style="width: 500px;"
+                        placeholder="eg. sunny, rainy, windy">
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-sm-12 my-2 ms-5 p-2">
+                    <label class="form-label" for="vering">Verb ending in ing:</label>
+                    <input class="form-control" type="text" id="vering" name="vering" style="width: 500px;"
+                        placeholder="eg. running, walking, jumping">
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-sm-12 my-2 ms-5 p-2">
+                    <label class="form-label" for="ver">Verb:</label>
+                    <input class="form-control" type="text" id="ver" name="ver" style="width: 500px;"
+                        placeholder="eg. run, walk, jump">
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-sm-6 my-2 ms-5 p-2">
+                    <p>Choose an Animal</p>
+                    <input type="radio" id="capy" name="animal" value="capybara">
+                    <label for="capy">Capybara</label><br>
+                    <input type="radio" id="ra" name="animal" value="rat">
+                    <label for="ra">Rat</label><br>
+                    <input type="radio" id="ca" name="animal" value="cat">
+                    <label for="ca">Cat</label><br>
+                    <input type="radio" id="coy" name="animal" value="coyote">
+                    <label for="coy">Coyote</label><br>
+                    <input type="radio" id="gec" name="animal" value="gecko">
+                    <label for="gec">Gecko</label><br>
+                    <input type="radio" id="opo" name="animal" value="opossum">
+                    <label for="opo">Opossum</label>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-sm-12 my-2 ms-5 p-2">
+                    <label class="form-label" for="bp">Body Part:</label>
+                    <input class="form-control" type="text" id="bp" name="bp" style="width: 500px;"
+                        placeholder="eg. leg, arm, hand">
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-sm-12 my-2 ms-5 p-2">
+                    <label class="form-label" for="adj">adjective:</label>
+                    <input class="form-control" type="text" id="adj" name="adj" style="width: 500px;"
+                        placeholder="eg. red, bloody, painful">
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-sm-12 my-2 ms-5 p-2">
+                    <label class="form-label" for="fex">Facial expression:</label>
+                    <input class="form-control" type="text" id="fex" name="fex" style="width: 500px;"
+                        placeholder="eg. pained, scared, overjoyed">
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-sm-12 my-2 ms-5 p-2">
+                    <label class="form-label" for="vers">Verb ending in s:</label>
+                    <input class="form-control" type="text" id="vers" name="vers" style="width: 500px;"
+                        placeholder="eg. runs, jumps, skips">
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-sm-12 my-2 ms-5 p-2">
+                    <label class="form-label" for="vered">Verb ending in ed:</label>
+                    <input class="form-control" type="text" id="vered" name="vered" style="width: 500px;"
+                        placeholder="eg. jumped, rolled, moved">
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-sm-12 my-2 ms-5 p-2">
+                    <label class="form-label" for="adje">Adjective:</label>
+                    <input class="form-control" type="text" id="adje" name="adje" style="width: 500px;"
+                        placeholder="eg. poor, green, crazy">
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-sm-12 my-2 ms-5 p-2">
+                    <label class="form-label" for="fee">Feeling:</label>
+                    <input class="form-control" type="text" id="fee" name="fee" style="width: 500px;"
+                        placeholder="eg. happy, scared, angry">
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-sm-12 my-2 ms-5 p-2">
+                    <label class="form-label" for="veb">Verb:</label>
+                    <input class="form-control" type="text" id="veb" name="veb" style="width: 500px;"
+                        placeholder="eg. run, skip, hop">
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-sm-12 my-2 ms-5 p-2">
+                    <label class="form-label" for="vebing">Verb ending in ing:</label>
+                    <input class="form-control" type="text" id="vebing" name="vebing" style="width: 500px;"
+                        placeholder="eg. jumping, dancing, singing">
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-sm-12 my-2 ms-5 p-2">
+                    <label class="form-label" for="erb">Verb:</label>
+                    <input class="form-control" type="text" id="erb" name="erb" style="width: 500px;"
+                        placeholder="eg. throw, kick, pick">
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-sm-12 my-2 ms-5 p-2">
+                    <label class="form-label" for="fverb">Verb:</label>
+                    <input class="form-control" type="text" id="fverb" name="fverb" style="width: 500px;"
+                        placeholder="eg. walk, run, hop, skip">
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-sm-12 my-2 ms-5 p-2">
+                    <label class="form-label" for="adv">Adverb ending in ly:</label>
+                    <input class="form-control" type="text" id="adv" name="adv" style="width: 500px;"
+                        placeholder="eg. gently, softly, carefully">
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-sm-12 my-2 ms-5 p-2">
+                    <label class="form-label" for="svers">verb ending in s:</label>
+                    <input class="form-control" type="text" id="svers" name="svers" style="width: 500px;"
+                        placeholder="eg. lays, runs, kicks">
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-sm-12 my-2 ms-5 p-2">
+                    <label class="form-label" for="bop">Body part:</label>
+                    <input class="form-control" type="text" id="bop" name="bop" style="width: 500px;"
+                        placeholder="eg. leg, head, foot">
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-sm-12 my-2 ms-5 p-2">
+                    <label class="form-label" for="ving">Verb ending in ing:</label>
+                    <input class="form-control" type="text" id="ving" name="ving" style="width: 500px;"
+                        placeholder="eg. holding, carrying, throwing">
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-sm-12 my-2 ms-5 p-2">
+                    <label class="form-label" for="veh">Vehicle:</label>
+                    <input class="form-control" type="text" id="veh" name="veh" style="width: 500px;"
+                        placeholder="eg. nissan rogue, mercedes-benz, toyota prius">
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-sm-12 my-2 ms-5 p-2">
+                    <label class="form-label" for="abd">adverb ending in ly:</label>
+                    <input class="form-control" type="text" id="abd" name="abd" style="width: 500px;"
+                        placeholder="eg. roughly, gently, kindly">
+                </div>
+            </div>
+            <div class="d-grid mt-3">
+                <button type="submit" class="btn btn-success">Explore the Forest</button>
+                <div class="row mt-3 pt-3">
+                    <div class="col-sm-12" id="funnycuties"></div>
+                </div>
+            </div>
+        </form>
+        <div class="row my-3 py-3">
+            <div id="output" class="col-sm-12 mx-auto bg-success p-5 rounded text-white text-center">
+                <h2>Story will go here!!!</h2>
+            </div>
+        </div>
+    </div>
+    <section>
+        <div class="container bg-success-subtle py-5 ps-5">
+            <div class="row">
+                <div class="col-sm-12">
+                    <p>"Which part of this Mad Libs project was the hardest, and how did you work through it?" I had a
+                        Hard time trying to come up with a story I had already finished in my head, but then I told
+                        myself to stop putting too much thought into it like I do with the stories I write.</p>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-sm-12">
+                    <p>"If you had another week, what would you add to or change about your page?" I would try to come
+                        up with something that references my favourite horror short novel I have No Mouth And I Must
+                        Scream</p>
+                </div>
+
+            </div>
+            <div class="row">
+                <div class="col-sm-12">
+                    <p>"What do you want to learn next in web development?" How to code a video game</p>
+                </div>
+            </div>
+        </div>
+    </section>
+</body>
+
+<footer>
+    <div class="container bg-success py-3 ps-3">
+        <div class="row">
+            <div class="col-sm-12 text-center text-white">
+                <h6>Story written and coded by Kai Schaaf</h6>
+            </div>
+        </div>
+    </div>
+</footer>
+<script src=" js/lib.js"></script>
+
+</html>
